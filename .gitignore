@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Build scratch
+MEGACHUNK_*.txt
+*-context.txt
+concatenated-files.txt
+project-structure-*.txt
+svg-*-check.txt
+c2a-pdp-check.txt
+nextjs-config-bundle-chunk.txt
